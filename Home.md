@@ -1,1 +1,1 @@
-Welcome to the CS3612017 wiki!
+# CS 361 2017
